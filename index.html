@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Boarding Sequence Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🚌 Bus Boarding Sequence Generator</h1>
+
+        <label for="input">Enter Booking Data (BookingID:Seats):</label>
+        <textarea id="input" rows="5" placeholder="101:A1,B1&#10;120:A20,C2"></textarea>
+
+        <button onclick="generate()">Generate Boarding Order</button>
+
+        <h2>Boarding Sequence:</h2>
+        <pre id="output"></pre>
+
+        <h2>Bus Layout Visualization:</h2>
+        <div id="bus-layout" class="bus-layout"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
